@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://github.com/aditya/msmd-college",
+  "homepage": "https://AdityaFreelance.github.io/MSMD/",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
