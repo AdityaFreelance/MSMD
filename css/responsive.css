@@ -1,0 +1,317 @@
+@media (max-width: 1440px) {
+    .hero-grid {
+        padding-block: 160px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        max-width: 100%;
+        padding-inline: 15px;
+        width: 100%;
+    }
+
+    .hero-grid {
+        padding-block: 130px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .nav-links {
+        gap: 16px;
+    }
+
+    .hero-grid {
+        grid-template-columns: minmax(0, 1fr) 300px;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .facilities-shell {
+        gap: 42px;
+        grid-template-columns: 1fr;
+    }
+
+    .facility-showcase {
+        min-height: auto;
+    }
+
+    .admission-box {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .section {
+        padding: 72px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+        z-index: 1002;
+    }
+
+    .nav-links {
+        background: var(--white);
+        border-left: 1px solid var(--line);
+        box-shadow: -20px 0 40px rgba(8, 40, 74, 0.12);
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        height: 100vh;
+        justify-content: flex-start;
+        padding: 96px 28px 28px;
+        position: fixed;
+        right: 0;
+        top: 0;
+        transform: translateX(100%);
+        transition: transform 0.25s ease;
+        width: min(82vw, 360px);
+        z-index: 1001;
+    }
+
+    .nav-links.is-open {
+        transform: translateX(0);
+    }
+
+    .nav-links a {
+        border-bottom: 1px solid var(--line);
+        font-size: 1rem;
+        padding: 16px 0;
+        width: 100%;
+    }
+
+    .nav-links a::after {
+        display: none;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        padding-block: 100px 72px;
+    }
+
+    .hero-panel {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero-panel div {
+        padding: 20px;
+    }
+
+    .hero-panel strong {
+        font-size: 1.8rem;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strip-grid div {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+        border-right: 0;
+    }
+
+    .strip-grid div:last-child {
+        border-bottom: 0;
+    }
+
+    .two-col,
+    .two-col.reverse,
+    .contact-grid,
+    .principal-card {
+        grid-template-columns: 1fr;
+    }
+
+    .image-stack {
+        min-height: auto;
+    }
+
+    .principal-photo img {
+        height: 390px;
+    }
+
+    .facility-photo-grid {
+        grid-template-rows: 300px 220px;
+    }
+
+    .facility-badge {
+        left: 18px;
+        top: 18px;
+    }
+
+    .cards.three {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid img:nth-child(1),
+    .gallery-grid img:nth-child(5) {
+        grid-column: span 1;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .nav-wrap {
+        height: 72px;
+    }
+
+    .brand-mark {
+        height: 42px;
+        width: 42px;
+    }
+
+    .brand strong {
+        font-size: 1rem;
+    }
+
+    .brand small {
+        font-size: 0.66rem;
+    }
+
+    .hero {
+        padding-top: 72px;
+    }
+
+    .hero-grid {
+        padding-block: 70px 54px;
+    }
+
+    .hero-bg {
+        background:
+            linear-gradient(180deg, rgba(8, 40, 74, 0.93), rgba(8, 40, 74, 0.76)),
+            url("../images/images1.webp") center/cover;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.45rem, 14vw, 4rem);
+        line-height: 1.04;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 58px 0;
+    }
+
+    .section-copy h2,
+    .section-title h2,
+    .admission-box h2,
+    .contact-info h2,
+    .principal-card h2,
+    .facilities-content h2 {
+        font-size: 2rem;
+    }
+
+    .image-stack {
+        display: block;
+    }
+
+    .image-stack img {
+        height: 300px;
+    }
+
+    .image-stack img:last-child {
+        display: none;
+    }
+
+    .feature-grid,
+    .facility-highlights,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .feature,
+    .principal-card,
+    .enquiry-form,
+    .facility-highlights article {
+        padding: 24px;
+    }
+
+    .principal-photo img,
+    .gallery-grid img {
+        height: 280px;
+    }
+
+    .facility-photo-grid {
+        gap: 12px;
+        grid-template-columns: 1fr;
+        grid-template-rows: 280px 180px 180px;
+    }
+
+    .facility-photo-grid img:first-child {
+        grid-row: auto;
+    }
+
+    .facility-photo-grid img:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .facility-badge {
+        border-width: 4px;
+        left: 14px;
+        padding: 15px 18px;
+        top: 14px;
+        width: 150px;
+    }
+
+    .facility-badge strong {
+        font-size: 2.25rem;
+    }
+}
+
+@media (max-width: 420px) {
+    .brand {
+        gap: 9px;
+    }
+
+    .brand small {
+        max-width: 150px;
+    }
+
+    .hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .hero-grid {
+        padding-block: 58px 44px;
+    }
+
+    .hero-panel div,
+    .strip-grid div {
+        padding: 18px;
+    }
+
+    .section-copy h2,
+    .section-title h2,
+    .admission-box h2,
+    .contact-info h2,
+    .principal-card h2,
+    .facilities-content h2 {
+        font-size: 1.78rem;
+    }
+
+    .contact-cards strong {
+        overflow-wrap: anywhere;
+    }
+}
