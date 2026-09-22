@@ -219,7 +219,7 @@ textarea {
 .hero-bg {
     background:
         linear-gradient(90deg, rgba(8, 40, 74, 0.94), rgba(8, 40, 74, 0.78) 48%, rgba(8, 40, 74, 0.38)),
-        url("../images/images1.webp") center/cover;
+        url("../images/school-campus/campus2.jpeg") center/cover;
     inset: 0;
     position: absolute;
 }
@@ -232,6 +232,23 @@ textarea {
     left: 0;
     position: absolute;
     width: 42%;
+}
+
+.page-hero {
+    background: linear-gradient(90deg, rgba(8, 40, 74, 0.96), rgba(13, 79, 139, 0.82)), url("../images/school-campus/campus5.jpeg") center/cover;
+    color: var(--white);
+    padding: 170px 0 90px;
+}
+
+.page-hero h1 {
+    font-size: clamp(2.4rem, 6vw, 4.8rem);
+    line-height: 1.05;
+    margin-bottom: 16px;
+}
+
+.page-hero p {
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 680px;
 }
 
 .hero-grid {
@@ -449,6 +466,14 @@ textarea {
     z-index: 2;
 }
 
+.standalone-photo {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    height: 420px;
+    object-fit: cover;
+    width: 100%;
+}
+
 .check-list {
     display: grid;
     gap: 12px;
@@ -527,10 +552,228 @@ textarea {
     color: var(--muted);
 }
 
+.text-link {
+    color: var(--blue);
+    display: inline-block;
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+.text-link:hover {
+    color: var(--gold-dark);
+}
+
+.page-intro {
+    color: var(--muted);
+    margin: 0 auto 42px;
+    max-width: 760px;
+    text-align: center;
+}
+
+.facility-detail-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.facility-detail {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.facility-detail:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-4px);
+}
+
+.facility-detail img {
+    height: 260px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.facility-detail-content {
+    padding: 24px;
+}
+
+.facility-detail h3 {
+    color: var(--navy);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.facility-detail p {
+    color: var(--muted);
+}
+
+.faq-list {
+    display: grid;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.faq-item {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+}
+
+.faq-item h3 {
+    color: var(--navy);
+    font-size: 1.05rem;
+    margin-bottom: 7px;
+}
+
+.faq-item p {
+    color: var(--muted);
+    margin: 0;
+}
+
+.gallery-group {
+    margin-top: 46px;
+}
+
+.gallery-group h3 {
+    color: var(--navy);
+    font-size: 1.45rem;
+    margin-bottom: 18px;
+}
+
+.faq-section {
+    background: var(--soft);
+}
+
+.faq-accordion {
+    display: grid;
+    gap: 14px;
+    margin: 0 auto;
+    max-width: 900px;
+}
+
+.faq-accordion details {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 22px rgba(8, 40, 74, 0.04);
+    overflow: hidden;
+}
+
+.faq-accordion details[open] {
+    border-color: rgba(201, 153, 19, 0.55);
+}
+
+.faq-accordion summary {
+    align-items: center;
+    color: var(--navy);
+    cursor: pointer;
+    display: flex;
+    font-size: 1rem;
+    font-weight: 700;
+    justify-content: space-between;
+    list-style: none;
+    padding: 20px 24px;
+}
+
+.faq-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-accordion summary::after {
+    color: var(--gold-dark);
+    content: "+";
+    flex: 0 0 auto;
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-left: 18px;
+}
+
+.faq-accordion details[open] summary::after {
+    content: "−";
+}
+
+.faq-answer {
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    padding: 16px 24px 20px;
+}
+
 .feature-grid {
     display: grid;
     gap: 22px;
     grid-template-columns: repeat(4, 1fr);
+}
+
+.leadership {
+    background: var(--white);
+}
+
+.team-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.team-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 12px 30px rgba(8, 40, 74, 0.07);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.team-card:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-4px);
+}
+
+.team-card img {
+    background: var(--soft);
+    height: 330px;
+    object-fit: cover;
+    object-position: center top;
+    width: 100%;
+}
+
+.team-card > div {
+    padding: 24px;
+}
+
+.team-role {
+    color: var(--blue);
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.team-card h3 {
+    color: var(--navy);
+    font-size: 1.35rem;
+    margin: 6px 0 10px;
+}
+
+.team-card p {
+    color: var(--muted);
+    font-size: 0.93rem;
+}
+
+.team-contact {
+    color: var(--blue);
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-top: 16px;
+}
+
+.team-contact:hover {
+    color: var(--gold-dark);
 }
 
 .facilities {
@@ -662,6 +905,10 @@ textarea {
         linear-gradient(rgba(8, 40, 74, 0.9), rgba(8, 40, 74, 0.9)),
         url("../images/image5.webp") center/cover;
     color: var(--white);
+}
+
+.admission-cta {
+    margin-bottom: 36px;
 }
 
 .admission-box {
@@ -838,7 +1085,7 @@ textarea {
 .footer-grid {
     display: grid;
     gap: 34px;
-    grid-template-columns: 1.3fr 0.7fr 1fr;
+    grid-template-columns: 1.35fr 0.8fr 0.8fr 1fr;
 }
 
 .site-footer h2 {

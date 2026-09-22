@@ -29,6 +29,20 @@
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .facility-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card:last-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        max-width: 50%;
+    }
+
     .facilities-shell {
         gap: 42px;
         grid-template-columns: 1fr;
@@ -90,6 +104,10 @@
     .hero-grid {
         grid-template-columns: 1fr;
         padding-block: 100px 72px;
+    }
+
+    .page-hero {
+        padding: 130px 0 72px;
     }
 
     .hero-panel {
@@ -185,10 +203,14 @@
         padding-block: 70px 54px;
     }
 
+    .page-hero {
+        padding: 110px 0 58px;
+    }
+
     .hero-bg {
         background:
             linear-gradient(180deg, rgba(8, 40, 74, 0.93), rgba(8, 40, 74, 0.76)),
-            url("../images/images1.webp") center/cover;
+            url("../images/school-campus/campus2.jpeg") center/cover;
     }
 
     .hero h1 {
@@ -240,6 +262,19 @@
         grid-template-columns: 1fr;
     }
 
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .facility-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-card:last-child {
+        grid-column: auto;
+        max-width: none;
+    }
+
     .card,
     .feature,
     .principal-card,
@@ -251,6 +286,14 @@
     .principal-photo img,
     .gallery-grid img {
         height: 280px;
+    }
+
+    .team-card img {
+        height: 360px;
+    }
+
+    .facility-detail img {
+        height: 240px;
     }
 
     .facility-photo-grid {
